@@ -1,0 +1,53 @@
+p {
+  font-family: "Noto Sans Sinhala", sans-serif;
+}
+
+h1,
+h3,
+button {
+  font-family: "Yaldevi", serif;
+}
+.header {
+  margin-top: 20px;
+
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ad-item {
+  border: 2px solid #000;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  color: blue;
+}
+.main {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 20px;
+}
+
+.ctitle {
+  font-family: "Yaldevi", serif;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.ad-form {
+  align-self: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
